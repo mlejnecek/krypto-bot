@@ -4,7 +4,7 @@
     "BTCUSDT": 76924.58,
     "ETHUSDT": 2263.75
   },
-  "prepnuti": 9,
+  "prepnuti": 10,
   "dily": {
     "BTC_50": {
       "coin": "BTCUSDT",
@@ -27,9 +27,8 @@
     "ETH_50": {
       "coin": "ETHUSDT",
       "sma": 50,
-      "cash": 0.0,
-      "qty": 0.10380806901803853,
-      "nakup_usdt": 166.66666666666666
+      "cash": 158.2222924892459,
+      "qty": 0.0
     },
     "ETH_100": {
       "coin": "ETHUSDT",
